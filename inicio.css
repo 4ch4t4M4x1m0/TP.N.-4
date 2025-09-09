@@ -1,0 +1,10 @@
+.contenedor{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    height: ;
+    background-color: black;
+}
+.cuerpo{
+    background-color: black;
+}

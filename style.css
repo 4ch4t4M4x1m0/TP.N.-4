@@ -1,0 +1,27 @@
+body{
+    background-image: url(IMG/componentes_fondo.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    background-color: black;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    margin-top: -10px;
+    color: aliceblue;
+    height: 50px;
+}
+ul li{
+    display: inline-block;
+    padding: 0px 20px;
+}
+h1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgba(90, 72, 255, 0.863);
+    margin-left: 35%;
+    background-color: rgba(255, 255, 255, 0.712);
+    width: 454px;
+}
